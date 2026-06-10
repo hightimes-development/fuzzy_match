@@ -1,0 +1,6 @@
+{
+    "require": {
+        "phpoffice/phpspreadsheet": "^1.30",
+        "openspout/openspout": "^3.7"
+    }
+}
